@@ -20,7 +20,7 @@ RubiQ [aligns the six faces automatically](https://github.com/dinethnethmika/Rub
 
 ## More projects
 
-**[Green Shuttle 2.0](https://github.com/dinethnethmika/green-shuttle)** &nbsp; `PHP` `MySQL`<br>
+**[Green Shuttle 2.0](https://github.com/dinethnethmika/green-shuttle-2.0)** &nbsp; `PHP` `MySQL`<br>
 Students can book a university shuttle, drivers can check passenger lists, and admins can schedule special trips.
 
 **[Niyara](https://github.com/dinethnethmika/niyara-platform)** &nbsp; `React` `GSAP`<br>
