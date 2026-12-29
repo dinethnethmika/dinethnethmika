@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="264" viewBox="0 0 1120 264" role="img" aria-labelledby="title desc">
+  <title id="title">Dineth Nethmika</title>
+  <desc id="desc">Software Engineering Undergraduate in Kalutara, Sri Lanka. An isometric cube with a raised top layer.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".35">
+      <stop stop-color="#0a121e"/><stop offset="1" stop-color="#0c2037"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#146b8d" stop-opacity=".55"/><stop offset="1" stop-color="#164568" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade">
+      <stop offset=".42" stop-color="#fff" stop-opacity="0"/><stop offset=".8" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#edfff8"/><stop offset="1" stop-color="#93f1f5"/>
+    </linearGradient>
+    <linearGradient id="left" x1=".1" y1="0" x2=".7" y2="1">
+      <stop stop-color="#48ffdf"/><stop offset="1" stop-color="#10b9b6"/>
+    </linearGradient>
+    <linearGradient id="right" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#52bcff"/><stop offset="1" stop-color="#3674ee"/>
+    </linearGradient>
+    <pattern id="lines" width="64" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 0 64 32 M0 32 64 0" fill="none" stroke="#70cee3" stroke-width=".85" opacity=".19"/>
+      <circle cx="32" cy="16" r="1.3" fill="#a1edfa" opacity=".33"/>
+    </pattern>
+    <mask id="m"><rect width="1120" height="264" fill="url(#fade)"/></mask>
+    <clipPath id="edge"><rect width="1120" height="264" rx="20"/></clipPath>
+    <rect id="tile" x="1.4" y="1.4" width="29.2" height="29.2" rx="4.2" stroke-width=".85"/>
+    <g id="row">
+      <use xlink:href="#tile"/>
+      <use xlink:href="#tile" x="32"/>
+      <use xlink:href="#tile" x="64"/>
+    </g>
+    <g id="face">
+      <use xlink:href="#row"/>
+      <use xlink:href="#row" y="32"/>
+      <use xlink:href="#row" y="64"/>
+    </g>
+    <path id="register" d="M-6 0H6 M0 -6V6" stroke="#7cd8e4" stroke-width="1.35"/>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1120" height="264" fill="url(#sky)"/>
+    <ellipse cx="895" cy="130" rx="295" ry="230" fill="url(#halo)"/>
+    <rect width="1120" height="264" fill="url(#lines)" mask="url(#m)"/>
+    <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+      <g transform="translate(60 56)" fill="none" stroke="#54e3cf" stroke-width="2.3">
+        <path d="M0 11Q-8 2-8-2A8 8 0 0 1 8-2Q8 2 0 11Z"/>
+        <circle cy="-2" r="2.6"/>
+      </g>
+      <text x="82" y="63" fill="#64e7d7" font-size="18" font-weight="600" letter-spacing="2.6">KALUTARA, SRI LANKA</text>
+      <text x="48" y="149" fill="#f4f8fd" font-size="74" font-weight="700" letter-spacing="-3.3">Dineth Nethmika<tspan fill="#54e3cf">.</tspan></text>
+      <text x="52" y="202" fill="#bfd1e6" font-size="31.5" font-weight="400" letter-spacing="-.55">Software Engineering Undergraduate</text>
+    </g>
+    <g transform="translate(896 139)">
+      <g stroke="#66dbeb" stroke-width="1.3" stroke-dasharray="4 6" opacity=".6" fill="none">
+        <path d="M-192 -80 0 16 192 -80M0 16V131M-146 72 0 -1 146 72"/>
+      </g>
+      <g opacity=".85">
+        <use xlink:href="#register" x="-192" y="-80"/><use xlink:href="#register" x="192" y="-80"/>
+        <use xlink:href="#register" x="-146" y="72"/><use xlink:href="#register" x="146" y="72"/>
+      </g>
+      <path d="M-102 55 0 106 102 55 0 4Z" fill="#081524" opacity=".6"/>
+      <path d="M-96 -16 0 -64 96 -16V48L0 96 -96 48Z" fill="#07182a" stroke="#051623" stroke-width="3" stroke-linejoin="round"/>
+      <use xlink:href="#face" transform="matrix(1 .5 -1 .5 0 -64)" fill="#173f5a" stroke="#428a9c"/>
+      <g transform="matrix(1 .5 0 1 -96 -16)" fill="url(#left)" stroke="#78f9de">
+        <use xlink:href="#row"/><use xlink:href="#row" y="32" opacity=".88"/>
+      </g>
+      <g transform="matrix(1 -.5 0 1 0 32)" fill="url(#right)" stroke="#76caff">
+        <use xlink:href="#row"/><use xlink:href="#row" y="32" opacity=".91"/>
+      </g>
+      <path d="M-96 -17V-38 M96 -16V-38 M0 32V11" stroke="#acf9ff" stroke-dasharray="2 2" stroke-width="1.6"/>
+      <g transform="translate(0 -20)">
+        <path d="M-96 -48 0 -96 96 -48V-16L0 32 -96 -16Z" fill="#081b2b" stroke="#071827" stroke-width="3" stroke-linejoin="round"/>
+        <use xlink:href="#face" transform="matrix(1 .5 -1 .5 0 -96)" fill="url(#top)" stroke="#efffff"/>
+        <use xlink:href="#row" transform="matrix(1 .5 0 1 -96 -48)" fill="url(#left)" stroke="#80fff0"/>
+        <use xlink:href="#row" transform="matrix(1 -.5 0 1 0 0)" fill="url(#right)" stroke="#9fddff"/>
+      </g>
+    </g>
+  </g>
+</svg>
