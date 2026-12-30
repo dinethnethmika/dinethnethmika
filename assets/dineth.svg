@@ -1,81 +1,82 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="264" viewBox="0 0 1120 264" role="img" aria-labelledby="title desc">
-  <title id="title">Dineth Nethmika</title>
-  <desc id="desc">Software Engineering Undergraduate in Kalutara, Sri Lanka. An isometric cube with a raised top layer.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="268" viewBox="0 0 1120 268" role="img" aria-labelledby="title" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif">
+  <title id="title">Dineth Nethmika · Software Engineering Undergraduate · Kalutara, Sri Lanka</title>
   <defs>
-    <linearGradient id="sky" x2="1" y2=".35">
-      <stop stop-color="#0a121e"/><stop offset="1" stop-color="#0c2037"/>
-    </linearGradient>
-    <radialGradient id="halo">
-      <stop stop-color="#146b8d" stop-opacity=".55"/><stop offset="1" stop-color="#164568" stop-opacity="0"/>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2=".5"><stop stop-color="#091522"/><stop offset="1" stop-color="#0b1d34"/></linearGradient>
+    <radialGradient id="glow" cx=".8" cy=".79" r=".49" gradientTransform="translate(0 -1.58) scale(1 3)">
+      <stop stop-color="#10375a"/><stop offset=".54" stop-color="#0b2039"/><stop offset="1" stop-color="#0b2039" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="fade">
-      <stop offset=".42" stop-color="#fff" stop-opacity="0"/><stop offset=".8" stop-color="#fff"/>
-    </linearGradient>
-    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#edfff8"/><stop offset="1" stop-color="#93f1f5"/>
-    </linearGradient>
-    <linearGradient id="left" x1=".1" y1="0" x2=".7" y2="1">
-      <stop stop-color="#48ffdf"/><stop offset="1" stop-color="#10b9b6"/>
-    </linearGradient>
-    <linearGradient id="right" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#52bcff"/><stop offset="1" stop-color="#3674ee"/>
-    </linearGradient>
-    <pattern id="lines" width="64" height="32" patternUnits="userSpaceOnUse">
-      <path d="M0 0 64 32 M0 32 64 0" fill="none" stroke="#70cee3" stroke-width=".85" opacity=".19"/>
-      <circle cx="32" cy="16" r="1.3" fill="#a1edfa" opacity=".33"/>
-    </pattern>
-    <mask id="m"><rect width="1120" height="264" fill="url(#fade)"/></mask>
-    <clipPath id="edge"><rect width="1120" height="264" rx="20"/></clipPath>
-    <rect id="tile" x="1.4" y="1.4" width="29.2" height="29.2" rx="4.2" stroke-width=".85"/>
-    <g id="row">
-      <use xlink:href="#tile"/>
-      <use xlink:href="#tile" x="32"/>
-      <use xlink:href="#tile" x="64"/>
-    </g>
-    <g id="face">
-      <use xlink:href="#row"/>
-      <use xlink:href="#row" y="32"/>
-      <use xlink:href="#row" y="64"/>
-    </g>
-    <path id="register" d="M-6 0H6 M0 -6V6" stroke="#7cd8e4" stroke-width="1.35"/>
+    <clipPath id="frame"><rect width="1120" height="268" rx="20"/></clipPath>
   </defs>
-  <g clip-path="url(#edge)">
-    <rect width="1120" height="264" fill="url(#sky)"/>
-    <ellipse cx="895" cy="130" rx="295" ry="230" fill="url(#halo)"/>
-    <rect width="1120" height="264" fill="url(#lines)" mask="url(#m)"/>
-    <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
-      <g transform="translate(60 56)" fill="none" stroke="#54e3cf" stroke-width="2.3">
-        <path d="M0 11Q-8 2-8-2A8 8 0 0 1 8-2Q8 2 0 11Z"/>
-        <circle cy="-2" r="2.6"/>
-      </g>
-      <text x="82" y="63" fill="#64e7d7" font-size="18" font-weight="600" letter-spacing="2.6">KALUTARA, SRI LANKA</text>
-      <text x="48" y="149" fill="#f4f8fd" font-size="74" font-weight="700" letter-spacing="-3.3">Dineth Nethmika<tspan fill="#54e3cf">.</tspan></text>
-      <text x="52" y="202" fill="#bfd1e6" font-size="31.5" font-weight="400" letter-spacing="-.55">Software Engineering Undergraduate</text>
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="268" fill="url(#base)"/>
+    <rect width="1120" height="268" fill="url(#glow)"/>
+    <g transform="translate(626 0) scale(1.015)" fill="none">
+        <defs>
+          <pattern id="dn-grid" patternUnits="userSpaceOnUse" width="66" height="26"><path d="M0 0 66 26M0 26 66 0" stroke="#61d8fc" stroke-opacity=".14" stroke-width=".85"/><circle cx="33" cy="13" r="1" fill="#74defd" opacity=".35"/></pattern>
+          <linearGradient id="dn-fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".52" stop-color="white"/></linearGradient>
+          <mask id="dn-mask"><rect x="-205" y="-140" width="810" height="560" fill="url(#dn-fade)"/></mask>
+          <linearGradient id="dn-mint" x2="1" y2=".4"><stop stop-color="#dcffff"/><stop offset=".5" stop-color="#5ffff0"/><stop offset="1" stop-color="#20a9ef"/></linearGradient>
+          <linearGradient id="dn-metal" x1=".1" y1="0" x2=".85" y2="1"><stop stop-color="#b7f4ff"/><stop offset=".3" stop-color="#718eae"/><stop offset=".75" stop-color="#436592"/><stop offset="1" stop-color="#92e5f3"/></linearGradient>
+          <linearGradient id="dn-keys" x1="0" y1="0" x2="1" y2=".5"><stop stop-color="#0a3c5e"/><stop offset="1" stop-color="#0a1830"/></linearGradient>
+          <linearGradient id="dn-screen" x2="1" y2="1"><stop stop-color="#143c56"/><stop offset=".55" stop-color="#091d33"/><stop offset="1" stop-color="#0e2e45"/></linearGradient>
+          <linearGradient id="dn-badge" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#137586"/><stop offset=".7" stop-color="#0c425f"/><stop offset="1" stop-color="#093553"/></linearGradient>
+          <linearGradient id="dn-side"><stop stop-color="#43a7c5"/><stop offset=".61" stop-color="#134877"/><stop offset=".66" stop-color="#26b2d2"/><stop offset="1" stop-color="#216da6"/></linearGradient>
+          <pattern id="dn-pattern" width="12" height="9" patternUnits="userSpaceOnUse"><rect width="10" height="7" x="1" y="1" rx="1.3" fill="url(#dn-keys)" stroke="#78deff" stroke-opacity=".45" stroke-width=".65"/></pattern>
+          <path id="dn-plus" d="M-5 0H5M0-5V5" stroke="#9beeed" stroke-width="1.3"/>
+        </defs>
+        <rect x="-205" y="-140" width="810" height="560" fill="url(#dn-grid)" mask="url(#dn-mask)"/>
+        <g opacity=".77">
+          <use xlink:href="#dn-plus" x="37" y="101"/><use xlink:href="#dn-plus" x="122" y="218"/><use xlink:href="#dn-plus" x="376" y="40"/><use xlink:href="#dn-plus" x="404" y="211"/>
+          <path d="m-15 185 73-29 1-30 73-29M314 74l60-24 61 24M338 189l66 26 58-24" stroke="#63b9df" stroke-dasharray="3 5"/>
+          <g fill="#81f3ee"><circle cx="57" cy="156" r="2.7"/><circle cx="376" cy="50" r="2.4"/><circle cx="430" cy="118" r="2.5"/><circle cx="51" cy="62" r="2.1"/><circle cx="76" cy="222" r="2.6"/></g>
+        </g>
+        <g class="dn-laptop">
+          <path d="m57 187 105-49 196 60-108 55Z" fill="#020e22" opacity=".54"/>
+          <path d="m64 174 188 55 90-42v10q0 2-4 4l-82 39q-6 3-12 1L70 187q-6-2-6-6Z" fill="url(#dn-side)" stroke="#032441" stroke-width="1.7"/>
+          <path d="m140 207 27 8q7 2 11-3l-43-13Z" fill="#163655"/>
+          <g transform="matrix(1 .312 -1 .48 156 132)">
+            <rect width="186" height="92" rx="5" fill="url(#dn-metal)" stroke="#b7f2ff" stroke-width="1.25"/>
+            <rect x="8" y="8" width="170" height="49" rx="3" fill="#173355" stroke="#98d7ed"/>
+            <rect x="10" y="10" width="166" height="45" fill="url(#dn-pattern)"/>
+            <rect x="54" y="46" width="74" height="7" rx="1.4" fill="#102643" stroke="#83dafa" stroke-width=".6"/>
+            <rect x="60" y="62" width="66" height="25" rx="3" fill="#66a6c6" stroke="#36567d" stroke-width="1.3"/>
+            <path d="M62 86h62" stroke="#c6fcff" opacity=".84"/>
+          </g>
+          <path d="m168 18 7-4q3-2 9 0l174 54q6 2 5 10l-15 107-7 5L172 41Z" fill="url(#dn-metal)" stroke="#8cdfff" stroke-width="1.6"/>
+          <g transform="matrix(1 .312 -.14 1 171.8 14)">
+            <rect width="186" height="118" rx="7" fill="#081627" stroke="#96dae9" stroke-width="1.6"/>
+            <rect x="6" y="6" width="174" height="105" rx="3" fill="url(#dn-screen)" stroke="#296481"/>
+            <path d="M6 20h174M43 20v90" stroke="#2d526a" stroke-width="1"/>
+            <circle cx="14" cy="13" r="2.1" fill="#fb8683"/><circle cx="21" cy="13" r="2.1" fill="#f9d36d"/><circle cx="28" cy="13" r="2.1" fill="#5cdace"/>
+            <path d="M72 13h39" stroke="#6a98b8" stroke-width="2.4" stroke-linecap="round"/>
+            <g fill="none" stroke-linecap="round" stroke-width="2.8">
+              <path d="M13 29h21m-18 8h17m-17 8h13m-13 16h18m-18 8h13m-13 8h10" stroke="#5782a4"/>
+              <path d="M13 53h21" stroke="#59e6db"/>
+              <path d="M53 30h23m-13 9h16m14 9h17M62 58h26m-13 9h19m-32 10h23m-13 9h7M54 96h11" stroke="#5ef1da"/>
+              <path d="M82 30h33M84 39h24M73 48h15m6 10h35M92 77h29M84 86h22" stroke="#69b8ff"/>
+              <path d="M120 30h11m-15 18h22m-38 19h36m-26 19h19" stroke="#e2b4ff"/>
+              <path d="M115 39h27M134 58h17M125 77h12M71 96h11" stroke="#f6d898"/>
+              <path d="M54 34v18M62 62v9" stroke="#477798" stroke-width="1"/>
+            </g>
+            <path d="M6 108h174" stroke="#38c8ce" stroke-width="2"/>
+          </g>
+          <g transform="matrix(1 -.335 .045 1 88 67)">
+            <rect x="-4" y="3" width="64" height="52" rx="9" fill="#061a33" stroke="#29a8be"/>
+            <rect width="64" height="52" rx="9" fill="url(#dn-badge)" stroke="url(#dn-mint)" stroke-width="1.7"/>
+            <path d="m20 17-10 9 10 9M44 17l10 9-10 9M36 12l-8 28" stroke="#a4fff2" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round"/>
+          </g>
+          <g transform="matrix(1 -.33 .04 1 342 126)">
+            <rect x="-4" y="3" width="50" height="51" rx="9" fill="#051b35" stroke="#2877b5"/>
+            <rect width="50" height="51" rx="9" fill="#113f71" stroke="#75ccff" stroke-width="1.6"/>
+            <g stroke="#aff7ff" stroke-width="3.2"><circle cx="16" cy="13" r="4.4"/><circle cx="16" cy="39" r="4.4"/><circle cx="34" cy="15" r="4.4"/><path d="M16 17.5v17M16 34c0-10 18-2 18-15"/></g>
+          </g>
+        </g>
     </g>
-    <g transform="translate(896 139)">
-      <g stroke="#66dbeb" stroke-width="1.3" stroke-dasharray="4 6" opacity=".6" fill="none">
-        <path d="M-192 -80 0 16 192 -80M0 16V131M-146 72 0 -1 146 72"/>
-      </g>
-      <g opacity=".85">
-        <use xlink:href="#register" x="-192" y="-80"/><use xlink:href="#register" x="192" y="-80"/>
-        <use xlink:href="#register" x="-146" y="72"/><use xlink:href="#register" x="146" y="72"/>
-      </g>
-      <path d="M-102 55 0 106 102 55 0 4Z" fill="#081524" opacity=".6"/>
-      <path d="M-96 -16 0 -64 96 -16V48L0 96 -96 48Z" fill="#07182a" stroke="#051623" stroke-width="3" stroke-linejoin="round"/>
-      <use xlink:href="#face" transform="matrix(1 .5 -1 .5 0 -64)" fill="#173f5a" stroke="#428a9c"/>
-      <g transform="matrix(1 .5 0 1 -96 -16)" fill="url(#left)" stroke="#78f9de">
-        <use xlink:href="#row"/><use xlink:href="#row" y="32" opacity=".88"/>
-      </g>
-      <g transform="matrix(1 -.5 0 1 0 32)" fill="url(#right)" stroke="#76caff">
-        <use xlink:href="#row"/><use xlink:href="#row" y="32" opacity=".91"/>
-      </g>
-      <path d="M-96 -17V-38 M96 -16V-38 M0 32V11" stroke="#acf9ff" stroke-dasharray="2 2" stroke-width="1.6"/>
-      <g transform="translate(0 -20)">
-        <path d="M-96 -48 0 -96 96 -48V-16L0 32 -96 -16Z" fill="#081b2b" stroke="#071827" stroke-width="3" stroke-linejoin="round"/>
-        <use xlink:href="#face" transform="matrix(1 .5 -1 .5 0 -96)" fill="url(#top)" stroke="#efffff"/>
-        <use xlink:href="#row" transform="matrix(1 .5 0 1 -96 -48)" fill="url(#left)" stroke="#80fff0"/>
-        <use xlink:href="#row" transform="matrix(1 -.5 0 1 0 0)" fill="url(#right)" stroke="#9fddff"/>
-      </g>
+    <g fill="#52efdb" color="#52efdb">
+      <svg x="51" y="44" width="21" height="23" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17.4 8.6C17.4 14 10 21 10 21S2.6 14 2.6 8.6a7.4 7.4 0 1 1 14.8 0Z"/><circle cx="10" cy="8.6" r="2.55"/></svg>
+      <text x="80" y="62" font-size="18" font-weight="650" letter-spacing="2.1">KALUTARA, SRI LANKA</text>
     </g>
+    <text x="49" y="156" font-size="70" font-weight="bold" letter-spacing="-3.4" fill="#f2f8ff">Dineth Nethmika<tspan fill="#52efdb">.</tspan></text>
+    <text x="51" y="210" font-size="29.5" fill="#cdddf2" letter-spacing="-.4">Software Engineering Undergraduate</text>
   </g>
 </svg>

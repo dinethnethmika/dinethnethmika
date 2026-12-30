@@ -1,31 +1,53 @@
 <p align="center">
-  <img src="./assets/dineth.svg" width="100%" alt="Dineth Nethmika · Software Engineering Undergraduate · Kalutara, Sri Lanka" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/dineth-mobile.svg">
+    <img src="./assets/dineth.svg" width="100%" alt="Dineth Nethmika · Software Engineering Undergraduate · Kalutara, Sri Lanka">
+  </picture>
 </p>
 
-I study at **NSBM Green University** and build full-stack web apps. My latest computer vision project started with a webcam and a Rubik’s Cube.
+I study at **NSBM Green University**. I build full-stack web apps, from the database to the interface, and I’m exploring computer vision and mobile development.
 
-## [RubiQ](https://github.com/dinethnethmika/RubiQ) · Rubik’s Cube solver
-
-When I tested my first scanner, keeping the cube lined up with the camera was harder than I expected. I redesigned it to [track all nine stickers](https://github.com/dinethnethmika/RubiQ/blob/main/backend/tracking.py) as the cube moves. It waits for seven consistent readings before saving a face.
-
-RubiQ [aligns the six faces automatically](https://github.com/dinethnethmika/RubiQ/blob/main/backend/alignment.py), so you can scan them in any order. You can then check the colors and follow a 3D guide one turn at a time.
+## Tech stack
 
 <p align="center">
-  <a href="./assets/scan.png"><img src="./assets/scan.png" width="32%" alt="Scan a tilted cube face with automatic sticker tracking" /></a>
-  <a href="./assets/review.png"><img src="./assets/review.png" width="32%" alt="Compare the detected colors with each captured face" /></a>
-  <a href="./assets/guide.png"><img src="./assets/guide.png" width="32%" alt="Follow the highlighted layer and arrow for each move" /></a>
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/tech-stack-mobile.svg">
+    <img src="./assets/tech-stack.svg" width="100%" alt="Python, JavaScript, PHP, React, FastAPI, OpenCV, MySQL, Git">
+  </picture>
 </p>
 
-`Python` `OpenCV` `FastAPI` `React`
+## Featured projects
 
-## More projects
+<table>
+  <thead>
+    <tr>
+      <th align="left" width="29%">Project</th>
+      <th align="left" width="47%">My contribution</th>
+      <th align="left" width="24%">Tech&shy;nologies</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/dinethnethmika/green-shuttle-2.0">Green Shuttle 2.0</a></td>
+      <td>Developed the backend and database for campus shuttle reservations.</td>
+      <td><code>PHP</code> <code>MySQL</code></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/dinethnethmika/RubiQ">RubiQ</a></td>
+      <td>Built a Rubik’s Cube solver that scans faces in any order and shows each move in 3D.</td>
+      <td><code>Python</code> <code>OpenCV</code> <code>React</code></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/dinethnethmika/niyara-platform">Niyara</a></td>
+      <td>Prototyped the landing page and sign-up flow for Sri Lankan rice farmers.</td>
+      <td><code>React</code> <code>GSAP</code></td>
+    </tr>
+  </tbody>
+</table>
 
-**[Green Shuttle 2.0](https://github.com/dinethnethmika/green-shuttle-2.0)** &nbsp; `PHP` `MySQL`<br>
-Students can book a university shuttle, drivers can check passenger lists, and admins can schedule special trips.
+## Connect with me
 
-**[Niyara](https://github.com/dinethnethmika/niyara-platform)** &nbsp; `React` `GSAP`<br>
-I prototyped the landing page and sign-up flow for a farm management app aimed at Sri Lankan rice farmers.
-
----
-
-[Connect with me on LinkedIn →](https://www.linkedin.com/in/dineth-nethmika-b82462394/)
+<p>
+  <a href="https://www.linkedin.com/in/dineth-nethmika-b82462394/"><img src="./assets/linkedin.svg" height="36" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:pkdnethmika@gmail.com"><img src="./assets/email.svg" height="36" alt="Email"></a>
+</p>
